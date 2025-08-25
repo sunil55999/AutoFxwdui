@@ -1,0 +1,5 @@
+{
+  "name": "Telegram Message Forwarding",
+  "description": "A mini app to manage and automate Telegram message forwarding between channels and users.",
+  "requestFramePermissions": []
+}
